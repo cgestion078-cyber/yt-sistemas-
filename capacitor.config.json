@@ -1,0 +1,9 @@
+{
+  "appId": "co.ytsistemas.asistente",
+  "appName": "YT Sistemas",
+  "webDir": "www",
+  "android": { "backgroundColor": "#ffffff" },
+  "plugins": {
+    "LocalNotifications": { "smallIcon": "ic_stat_yt", "iconColor": "#1747C7" }
+  }
+}
